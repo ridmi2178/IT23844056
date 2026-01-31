@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Singlish to Sinhala Translator - Playwright Test Suite
 
 ## Project Overview
@@ -272,3 +273,7 @@ This is an academic assignment for IT3040 - Introduction to Test and Performance
 
 **Last Updated:** January 30, 2026  
 **Status:** ✅ Complete and Passing
+=======
+# IT23844056
+ITPM Assignment1
+>>>>>>> a82f23eb58b7433e6b9f269257bb982f592eb4dc
